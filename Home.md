@@ -42,5 +42,3 @@
 
 
 
-
-[동방사용 일지](https://www.notion.so/f065bfeb9e7248c28d7812ae06b941c9)
