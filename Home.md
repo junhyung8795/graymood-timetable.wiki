@@ -27,6 +27,12 @@
 
 - [예약사항 삭제](예약사항-삭제)
 
+와이어 프레임 
+![image](https://user-images.githubusercontent.com/109512586/229444007-d508e64c-cef9-41ca-a255-51e590d3fcd7.png)
+
+![image](https://user-images.githubusercontent.com/109512586/229443931-c36894e8-a6db-466a-a721-605521da0b83.png)
+
+
 
 
 
