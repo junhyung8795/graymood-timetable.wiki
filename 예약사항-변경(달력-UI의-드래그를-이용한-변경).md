@@ -84,4 +84,3 @@ Allow: POST, PUT, PATCH, DELETE
     "message": "Method GET Not Allowed" // 예: GET으로 요청할 경우
 }
 ```
-```
